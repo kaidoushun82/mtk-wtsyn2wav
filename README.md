@@ -31,8 +31,7 @@ Requires (to be installed with pip install): `unicorn`, `pyelftools`, `clang`, `
 ## Known quirks
 * `--tonegain` (MelSyn_Init "tonegain") is a linear gain: 0 is silence, 512 (default) peaks around 16k for a
   chord, ~1024+ reaches the built-in limiter (~28.8k). Raise/lower to taste.
-* Every note measures a constant ~-22 cents flat, independent of sample rate, so it is most likely in
-  the wavetable's tuning data / synth tables rather than the emulation. Worth a check against the real device.
+* Some CMIDI renders may have "stray notes" at the end.
 
 ## Optional: --fast-forward
 Only for the case where the hook functions are placeholders that fail MelPar_Parse's check (each failing
